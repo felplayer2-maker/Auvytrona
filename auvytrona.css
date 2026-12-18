@@ -1,0 +1,20 @@
+
+/* Auvytrona identity overrides — original portfolio content/layout retained */
+.brand .brand-name { color: #f4f7ff; font-family: Arial, sans-serif; font-weight: 900; letter-spacing: .02em; }
+.brand .brand-caption { color: #20ddff; letter-spacing: .12em; }
+.company-logo-wrap { width: min(230px, 65%); aspect-ratio: 1; margin: 0 auto 1rem; border-radius: 50%; overflow: hidden; border: 1px solid rgba(32,221,255,.5); box-shadow: 0 0 35px rgba(32,221,255,.2), 0 0 55px rgba(117,92,255,.15); }
+.company-logo-wrap .company-logo { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.social-links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.social-link { display:flex; align-items:center; gap:.8rem; padding:1rem; border-radius:1rem; border:1px solid rgba(32,221,255,.18); background:linear-gradient(145deg,rgba(18,25,43,.94),rgba(10,14,26,.98)); transition:.2s; }
+.social-link:hover { transform:translateY(-4px); border-color:rgba(32,221,255,.55); }
+.social-symbol { width:46px; height:46px; flex:0 0 46px; display:grid; place-items:center; border-radius:13px; background:rgba(32,221,255,.09); color:#20ddff; font:900 1.5rem Arial,sans-serif; }
+.social-link span:last-child { display:grid; gap:.2rem; }
+.social-link strong { font:800 1rem Arial,sans-serif; direction:ltr; }
+.social-link small { color:var(--muted); font-size:.8rem; }
+.youtube .social-symbol { color:#ff4545; }
+.tiktok .social-symbol { color:#fff; }
+.facebook .social-symbol { color:#5898ff; }
+.instagram .social-symbol { color:#ff7bbd; }
+.contact-info li { overflow-wrap:anywhere; }
+@media(max-width:920px){.social-links{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){.social-links{grid-template-columns:1fr;}}
